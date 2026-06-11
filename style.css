@@ -1,0 +1,15 @@
+.main{
+    background:
+    linear-gradient(
+        to right,
+        rgb(13 110 253) 0%,
+        rgb(13 110 253) 85%,
+        transparent 100%
+    ),
+    url("img/img-treno.jpg");
+
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: right;
+    height: 100%;
+}
